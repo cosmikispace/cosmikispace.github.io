@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CosMiKi Space — косметолог на Печерську, Київ</title>
+<meta name="claude:search" content="Робоча збірка нової головної сторінки косметологічного кабінету: HTML, CSS і JavaScript без залежностей. Блоки з форматами першого візиту, файлом-заключенням, каруселями результатів і відгуків, прайсом, питаннями та контактами з картою. Світла тепла палітра, шрифт Montserrat. Лендинг, каркас сайту.">
+<!-- Google Maps iframe and Telegram/Viber links work on the real hosting; artifact preview blocks external iframes -->
+
+<meta name="description" content="Косметологічний кабінет на Печерську. Консультація 1 500 грн або Intro з процедурою 2 800 грн. Акне, постакне, розацеа, підбір домашнього догляду. Файл-заключення одразу після візиту.">
+<!-- preview build: not for search engines until launch -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="#top" aria-label="CosMiKi Space — на початок сторінки">
+      <img class="brand__logo" src="assets/logo.png" alt="" width="90" height="50">
+      <span class="brand__divider" aria-hidden="true"></span>
+      <span class="brand__text"><span class="brand__name">CosMiKi Space</span><span class="brand__desc">косметологічний кабінет</span></span>
+    </a>
+    <nav class="nav" aria-label="Розділи">
+      <ul class="nav__links">
+        <li><a href="#formats">Формати</a></li>
+        <li><a href="#results">Результати</a></li>
+        <li><a href="#prices">Ціни</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+      </ul>
+      <a class="btn btn--dark btn--sm" href="https://cosmetologmikhno.t.me/" data-track="book_header">Записатися</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. Hero -->
+  <section class="container hero">
+    <div class="hero__text">
+      <p class="eyebrow">Косметологічний кабінет · Печерськ, Київ</p>
+      <h1 class="hero__title">Чиста й здорова шкіра — без зайвих процедур</h1>
+      <p class="hero__lead">Розберемося, що відбувається з твоєю шкірою, і складемо план догляду, який справді працює.</p>
+      <div class="hero__actions">
+        <a class="btn btn--accent btn--lg" href="https://cosmetologmikhno.t.me/" data-track="book_hero">Записатися</a>
+        <a class="link" href="#formats">Порівняти формати</a>
+      </div>
+      <dl class="facts">
+        <div><dt>1&nbsp;500&nbsp;грн</dt><dd>консультація</dd></div>
+        <div><dt>2&nbsp;800&nbsp;грн</dt><dd>Intro з процедурою</dd></div>
+        <div><dt>6&nbsp;років</dt><dd>практики, медична освіта</dd></div>
+      </dl>
+    </div>
+    <div class="photo photo--hero" role="img" aria-label="Фото Марії в кабінеті">Фото Марії в кабінеті</div>
+  </section>
+
+  <!-- 2. Problems -->
+  <section class="container section split">
+    <h2 class="h2 split__head">З чим до нас приходять</h2>
+    <ul class="problems split__body">
+      <li><h3>Висипи різної етіології</h3><p>З’ясовуємо причину, а не лише прибираємо наслідки.</p></li>
+      <li><h3>Акне, постакне, розацеа</h3><p>Працюємо поетапно: план терапії плюс домашній догляд.</p></li>
+      <li><h3>«Не знаю, що мені підходить»</h3><p>Підберемо догляд під твою шкіру й бюджет.</p></li>
+      <li><h3>Багато засобів, а результату немає</h3><p>Розберемо твою поличку й залишимо лише те, що працює.</p></li>
+    </ul>
+  </section>
+
+  <!-- 3. Formats -->
+  <section id="formats" class="band">
+    <div class="container section">
+      <div class="section__head">
+        <h2 class="h2">Обери свій перший крок</h2>
+        <p class="muted">Обидва формати починаються з розмови й огляду і закінчуються файлом-заключенням. Різниця одна — чи робимо процедуру того ж дня.</p>
+      </div>
+      <div class="formats">
+        <article class="card">
+          <p class="card__meta">до 1 години · онлайн або в кабінеті</p>
+          <div class="card__title"><h3>Консультація</h3><span class="card__price">1&nbsp;500&nbsp;грн</span></div>
+          <ul class="lines">
+            <li>Розмова: скарги, спосіб життя, твій теперішній догляд</li>
+            <li>Огляд шкіри</li>
+            <li>Файл-заключення одразу після візиту</li>
+            <li>Підбір домашнього догляду під твій бюджет</li>
+            <li>Календар догляду: коли й що наносити, коли наступний візит</li>
+          </ul>
+          <p class="card__note">Онлайн — у переписці: анкета й фото при денному світлі, а відповідаєш, коли тобі зручно.</p>
+          <a class="btn btn--outline" href="https://cosmetologmikhno.t.me/" data-track="book_consultation">Записатися на консультацію</a>
+        </article>
+        <article class="card card--dark">
+          <p class="card__meta">90 хвилин · у кабінеті</p>
+          <div class="card__title"><h3>Intro</h3><span class="card__price">2&nbsp;800&nbsp;грн</span></div>
+          <ul class="lines">
+            <li>Усе, що входить у консультацію</li>
+            <li>Процедура за станом шкіри: підготовка до подальшої роботи або зняття загострення, якщо воно є</li>
+          </ul>
+          <p class="card__note">Процедуру обираємо на місці — лише ту, яка потрібна твоїй шкірі саме зараз. Жодних курсів «про всяк випадок».</p>
+          <a class="btn btn--accent" href="https://cosmetologmikhno.t.me/" data-track="book_intro">Записатися на Intro</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. File -->
+  <section class="container section file">
+    <div class="file__text">
+      <h2 class="h2">Що ти отримуєш після візиту</h2>
+      <p class="muted">Не список кремів, а твій персональний план за підсумками візиту. Отримуєш його одразу.</p>
+      <ol class="numbered">
+        <li><span><strong>Стан шкіри й тактика</strong> — що бачимо і як із цим працюватимемо</span></li>
+        <li><span><strong>Що відбувається з твоєю шкірою</strong> — причини, тригери й скільки часу потрібно</span></li>
+        <li><span><strong>План роботи</strong> — догляд, процедури, які посилять результат, повторна консультація</span></li>
+        <li><span><strong>Домашній догляд</strong> — конкретні засоби й навіщо кожен</span></li>
+        <li><span><strong>Активи</strong> — як вводити кислоти чи ретиноїди і яких реакцій чекати</span></li>
+        <li><span><strong>Календар догляду</strong> — графік засобів, повторних візитів і процедур</span></li>
+      </ol>
+    </div>
+    <figure class="fv" aria-label="Приклад файлу-заключення: один PDF-файл із розділами">
+      <div class="fv__bar">
+        <svg width="30" height="36" viewBox="0 0 30 36" aria-hidden="true"><path d="M3 1h17l9 9v23a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#FBF7F4" stroke="#A98676" stroke-width="1.2"/><path d="M20 1v9h9" fill="none" stroke="#A98676" stroke-width="1.2"/><rect x="4" y="20" width="18" height="9" rx="2" fill="#E27A48"/><text x="13" y="27" font-size="6.5" font-family="Montserrat, sans-serif" font-weight="700" text-anchor="middle" fill="#2E211B">PDF</text></svg>
+        <div><span class="fv__name">Заключення_косметолога.pdf</span><span class="fv__meta">один файл · надсилаємо одразу після візиту</span></div>
+      </div>
+      <div class="fv__body">
+        <img class="fv__page" src="assets/pdf-p1.jpg" alt="Перша сторінка файлу-заключення: ім’я клієнтки, скарги, стан шкіри, тактика" loading="lazy">
+        <div class="fv__next">
+          <div class="fv__label">Далі у файлі</div>
+          <ul>
+            <li><img class="fv__thumb" src="assets/pdf-p2.jpg" alt="" loading="lazy"><span>Що відбувається з твоєю шкірою</span></li>
+            <li><span class="fv__thumb fv__thumb--sk" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>План роботи</span></li>
+            <li><img class="fv__thumb" src="assets/pdf-p4.jpg" alt="" loading="lazy"><span>Рекомендації по догляду</span></li>
+            <li><span class="fv__thumb fv__thumb--sk" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Актив</span></li>
+            <li><span class="fv__thumb fv__thumb--sk" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Календар догляду</span></li>
+            <li><span class="fv__thumb fv__thumb--sk" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Рекомендації на завершення</span></li>
+          </ul>
+        </div>
+      </div>
+      <figcaption>Приклад для вигаданої клієнтки. Розділи файлу залежать від твого плану.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 5. Steps -->
+  <section class="rule">
+    <div class="container section">
+      <h2 class="h2">Три кроки до плану</h2>
+      <ol class="steps">
+        <li><span class="steps__n">01</span><h3>Обираєш формат</h3><p>Консультацію чи Intro — і пишеш нам у зручний месенджер. Вагаєшся? Напиши, підкажемо.</p></li>
+        <li><span class="steps__n">02</span><h3>Візит</h3><p>Розмова й огляд шкіри. На Intro — ще й процедура за станом шкіри. Консультацію можна пройти онлайн — у переписці, коли тобі зручно.</p></li>
+        <li><span class="steps__n">03</span><h3>Файл-заключення</h3><p>Одразу після візиту: стан шкіри, план, домашній догляд і календар. Повторна консультація — 1&nbsp;000&nbsp;грн.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 6–7. Results + reviews -->
+  <section id="results" class="container section">
+    <div class="row-head">
+      <h2 class="h2">Результати наших клієнток</h2>
+      <div class="carousel-nav"><span class="muted small">Гортай, щоб побачити більше</span>
+        <button class="round" type="button" data-scroll="results" data-dir="-1" aria-label="Попередні результати">‹</button>
+        <button class="round" type="button" data-scroll="results" data-dir="1" aria-label="Наступні результати">›</button>
+      </div>
+    </div>
+    <!-- TODO: replace placeholders with ~10 before/after photos + captions -->
+    <div class="carousel" id="carousel-results" tabindex="0" aria-label="Результати клієнток">
+      <figure class="slide"><div class="photo photo--ba">До / після</div><figcaption>[Проблема] · [візити] · [термін]</figcaption></figure>
+      <figure class="slide"><div class="photo photo--ba">До / після</div><figcaption>[Проблема] · [візити] · [термін]</figcaption></figure>
+      <figure class="slide"><div class="photo photo--ba">До / після</div><figcaption>[Проблема] · [візити] · [термін]</figcaption></figure>
+      <figure class="slide"><div class="photo photo--ba">До / після</div><figcaption>[Проблема] · [візити] · [термін]</figcaption></figure>
+      <figure class="slide"><div class="photo photo--ba">До / після</div><figcaption>[Проблема] · [візити] · [термін]</figcaption></figure>
+      <figure class="slide"><div class="photo photo--ba">До / після</div><figcaption>[Проблема] · [візити] · [термін]</figcaption></figure>
+    </div>
+    <p class="muted small">Фото опубліковані за згодою клієнток. Результат залежить від стану шкіри та регулярності домашнього догляду.</p>
+
+    <div class="row-head row-head--rule">
+      <div><h2 class="h2 h2--sm">Що кажуть клієнтки</h2><p class="muted small">Відгуки з Instagram і Telegram — як є, без редагування.</p></div>
+      <div class="carousel-nav">
+        <button class="round" type="button" data-scroll="reviews" data-dir="-1" aria-label="Попередні відгуки">‹</button>
+        <button class="round" type="button" data-scroll="reviews" data-dir="1" aria-label="Наступні відгуки">›</button>
+      </div>
+    </div>
+    <!-- TODO: replace placeholders with ~10 review screenshots (9:16) -->
+    <div class="carousel" id="carousel-reviews" tabindex="0" aria-label="Відгуки клієнток">
+      <div class="shot">Скрин відгуку</div><div class="shot">Скрин відгуку</div><div class="shot">Скрин відгуку</div>
+      <div class="shot">Скрин відгуку</div><div class="shot">Скрин відгуку</div><div class="shot">Скрин відгуку</div>
+    </div>
+  </section>
+
+  <!-- 8. About -->
+  <section class="band">
+    <div class="container section about">
+      <div class="photo photo--portrait" role="img" aria-label="Портрет Марії">Портрет Марії</div>
+      <div class="about__text">
+        <h2 class="h2">Знайомся: Марія Михно</h2>
+        <p class="muted">Медична освіта і 6 років практики. Працюю із запальними висипаннями, акне та розацеа і підбираю догляд під будь-який бюджет.</p>
+        <blockquote class="quote">«Моя мета — не кількість процедур, а здоровий і прогнозований результат. Тому на консультації ми обираємо лише те, що дійсно потрібно твоїй шкірі.»</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Prices -->
+  <section id="prices" class="container section split">
+    <div class="split__head">
+      <h2 class="h2">Ціни</h2>
+      <p class="muted small">Починаємо з консультації або Intro. Процедури призначаємо лише після них — і тільки якщо вони потрібні.</p>
+    </div>
+    <div class="split__body prices">
+      <h3 class="label">Перший візит</h3>
+      <ul class="price-list">
+        <li><span>Первинна консультація <small>· онлайн або в кабінеті</small></span><b>1&nbsp;500&nbsp;грн</b></li>
+        <li><span>Intro <small>· консультація + процедура, 90 хв</small></span><b>2&nbsp;800&nbsp;грн</b></li>
+        <li><span>Повторна консультація</span><b>1&nbsp;000&nbsp;грн</b></li>
+      </ul>
+      <h3 class="label">Процедури</h3>
+      <ul class="price-list">
+        <li><span>Чистка обличчя + пілінг</span><b>2&nbsp;600&nbsp;грн</b></li>
+        <li><span>Комбінована чистка обличчя</span><b>2&nbsp;300&nbsp;грн</b></li>
+        <li><span>Поверхневі пілінги <small>· підбираємо за станом шкіри</small></span><b>1&nbsp;900&nbsp;грн</b></li>
+        <li><span>Мікронідлінг</span><b>3&nbsp;100&nbsp;грн</b></li>
+        <li><span>Відновлююча процедура</span><b>2&nbsp;300&nbsp;грн</b></li>
+      </ul>
+      <h3 class="label">Доповнення до процедури</h3>
+      <ul class="price-list">
+        <li><span>Масаж кріосферами</span><b>400&nbsp;грн</b></li>
+        <li><span>Альгінатна маска</span><b>450&nbsp;грн</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 10. FAQ -->
+  <section class="rule">
+    <div class="container section split">
+      <div class="split__head">
+        <h2 class="h2">Питання та відповіді</h2>
+        <p class="hint"><span class="plus plus--sm" aria-hidden="true">+</span>Натисни на питання, щоб побачити відповідь</p>
+      </div>
+      <div class="split__body faq">
+        <details open><summary>Чим консультація відрізняється від Intro?<span class="plus" aria-hidden="true">+</span></summary><p>Консультація: розмова, огляд, файл-заключення з планом, підбір домашнього догляду й календар. Intro — усе те саме плюс процедура за станом шкіри: підготовка до подальшої роботи або зняття загострення.</p></details>
+        <details><summary>Не знаю, що мені потрібно. З чого почати?<span class="plus" aria-hidden="true">+</span></summary><p>З консультації або Intro. Вагаєшся між ними — напиши нам, підкажемо за твоїм запитом.</p></details>
+        <details><summary>Мені обов’язково призначать курс процедур?<span class="plus" aria-hidden="true">+</span></summary><p>Ні. Якщо шкірі достатньо домашнього догляду, ми так і скажемо.</p></details>
+        <details><summary>З якими засобами ви працюєте на процедурах?<span class="plus" aria-hidden="true">+</span></summary><p>З професійними брендами: AG Skin, ISOV, ClearChoice, Renew.</p></details>
+        <details><summary>Скільки коштуватиме домашній догляд?<span class="plus" aria-hidden="true">+</span></summary><p>Підбираємо засоби під твій бюджет, зокрема аптечні.</p></details>
+        <details><summary>Як підготуватися до візиту?<span class="plus" aria-hidden="true">+</span></summary><p>Ніяк — просто приходь. Про все інше подбаємо ми.</p></details>
+        <details><summary>Чи можна пройти консультацію онлайн?<span class="plus" aria-hidden="true">+</span></summary><p>Так, у переписці. Після оплати надішлемо коротку анкету й попросимо фото при денному світлі. Відповідаєш, коли тобі зручно, — не треба підлаштовуватися під час дзвінка. Наприкінці отримуєш той самий файл-заключення і календар догляду. Intro — лише в кабінеті, бо включає процедуру.</p></details>
+        <details><summary>Де ви знаходитесь?<span class="plus" aria-hidden="true">+</span></summary><p>Печерськ, бульвар Лесі Українки, 34. Прийом за попереднім записом.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Contacts -->
+  <section id="contacts" class="dark">
+    <div class="container section contacts">
+      <div class="contacts__text">
+        <h2 class="h2 h2--lg">Почни з першого кроку</h2>
+        <p class="lead-light">Напиши нам — підберемо формат і зручний час.</p>
+        <div class="contacts__buttons">
+          <a class="btn btn--accent" href="https://cosmetologmikhno.t.me/" data-track="book_telegram">Telegram</a>
+          <a class="btn btn--ghost" href="https://www.instagram.com/cosmetolog.mikhno" data-track="book_instagram">Instagram</a>
+          <a class="btn btn--ghost" href="viber://chat?number=%2B380954180923" data-track="book_viber">Viber</a>
+        </div>
+        <address class="address">
+          <strong>бульвар Лесі Українки, 34</strong>
+          <span>Печерськ, Київ · прийом за попереднім записом</span>
+        </address>
+      </div>
+      <div class="map">
+        <iframe title="CosMiKi Space на карті" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=50.4218693,30.5445025&amp;z=17&amp;output=embed"></iframe>
+        <a class="map__open" href="https://www.google.com/maps/search/?api=1&amp;query=50.4218693%2C30.5445025">Відкрити в Google Maps ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© <span id="year">2026</span> CosMiKi Space</span>
+    <a href="https://www.cosmiki.space/privacy-policy">Політика конфіденційності</a>
+  </div>
+</footer>
+
+<a class="mobile-cta btn btn--accent" href="https://cosmetologmikhno.t.me/" data-track="book_sticky">Записатися</a>
+
+<script src="app.js" defer></script>
+</body>
+</html>
