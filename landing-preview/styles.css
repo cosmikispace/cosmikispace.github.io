@@ -155,8 +155,10 @@ ul, ol { padding: 0; list-style: none; }
 .game { display: flex; flex-wrap: wrap; align-items: center; gap: 40px; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 40px; }
 .game__text { flex: 1 1 360px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
 .game__lead { margin: 0; max-width: 520px; font-size: 17px; line-height: 1.6; color: var(--muted); }
-.game__art { flex: 0 1 300px; width: 100%; max-width: 300px; height: auto; }
-@media (max-width: 720px) { .game { padding: 24px; gap: 24px; } .game__lead { font-size: 16px; } .game__art { max-width: none; flex-basis: 100%; height: 150px; border-radius: 18px; } }
+.game__shot { position: relative; flex: 1 1 380px; max-width: 520px; margin: 0; border-radius: var(--radius-md); overflow: hidden; box-shadow: 0 12px 30px rgba(46,33,27,.10); }
+.game__shot img { display: block; width: 100%; height: auto; }
+.game__tag { position: absolute; top: 12px; left: 12px; font-size: 11px; font-weight: 500; letter-spacing: .5px; color: var(--ink); background: rgba(251,247,244,.9); padding: 4px 10px; border-radius: 999px; }
+@media (max-width: 720px) { .game { padding: 24px; gap: 24px; } .game__lead { font-size: 16px; } .game__shot { max-width: none; flex-basis: 100%; } }
 
 /* steps */
 .steps { display: flex; flex-wrap: wrap; gap: 40px; margin-top: 40px; }
