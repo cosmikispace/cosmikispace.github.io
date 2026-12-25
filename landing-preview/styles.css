@@ -231,7 +231,6 @@ ul, ol { padding: 0; list-style: none; }
 .footer a { color: #D9C7BC; }
 
 /* mobile */
-.mobile-cta { display: none; }
 @media (max-width: 900px) {
   .hero__title { font-size: 44px; }
   .h2 { font-size: 34px; }
@@ -247,9 +246,6 @@ ul, ol { padding: 0; list-style: none; }
   .hero__title { font-size: 36px; letter-spacing: -0.8px; }
   .card { padding: 28px; }
   .carousel-nav .muted { display: none; }
-  .mobile-cta { display: flex; position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 20; box-shadow: 0 8px 24px rgba(46,33,27,.25); opacity: 0; transform: translateY(24px); pointer-events: none; visibility: hidden; transition: opacity .25s ease, transform .25s ease, visibility 0s linear .25s; }
-  .mobile-cta.is-visible { opacity: 1; transform: none; pointer-events: auto; visibility: visible; transition: opacity .25s ease, transform .25s ease, visibility 0s; }
-  .footer__inner { padding-bottom: 96px; }
 }
 
 /* mobile type scale */
@@ -269,6 +265,5 @@ ul, ol { padding: 0; list-style: none; }
   .btn--lg { padding: 15px 30px; font-size: 16px; }
   .lead-light { font-size: 16px; }
 }
-@media (prefers-reduced-motion: reduce) { .mobile-cta { transition: none !important; } }
 
 @media (max-width: 720px) { .slide { flex-basis: 78vw; } .review { flex-basis: 82vw; } .carousel--reviews { align-items: flex-start; } }
