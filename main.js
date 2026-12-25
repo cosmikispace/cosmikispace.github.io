@@ -10,9 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let availableProducts = [];
 
     // Загружаем список товаров с сервера, сохраняем и логируем результат
-    fetch("https://cosmiki.space/_functions/products", {
-        headers: {"x-api-key": "1Yqs69zJ0mrxv8c99dF2Gg4pG4b3JEss"},
-    }).then(res => {
+    fetch("https://www.cosmiki.space/api/products").then(res => {
         if (!res.ok) throw new Error(`Network response was not ok: ${res.status}`);
         return res.json();
     }).then(data => {
@@ -110,7 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
             availableProducts.forEach(product => {
                 const option = document.createElement('option');
                 option.value = product.id; // унікальний ID продукту
-                option.textContent = `${product.title} - ${product.price} грн`;
+                option.textContent = `${product.title} - ${product.price}`; // «грн» вже є в самій ціні
                 option.dataset.imageUrl = product.imageUrl || "";
                 option.dataset.price = product.price || "Ціна не вказана";
                 option.dataset.description = product.description || "Опис відсутній";
