@@ -12,12 +12,13 @@
     });
   });
 
-  // Booking-button clicks → analytics, if present (GA4 gtag or Meta Pixel)
+  // Booking-button (book_*) and other tracked clicks → analytics, if present (GA4 gtag or Meta Pixel)
   document.querySelectorAll('[data-track]').forEach(function (el) {
     el.addEventListener('click', function () {
       var name = el.dataset.track;
-      if (typeof window.gtag === 'function') window.gtag('event', 'book_click', { placement: name });
-      if (typeof window.fbq === 'function') window.fbq('trackCustom', 'BookClick', { placement: name });
+      var isBooking = name.indexOf('book_') === 0;
+      if (typeof window.gtag === 'function') window.gtag('event', isBooking ? 'book_click' : name, isBooking ? { placement: name } : {});
+      if (typeof window.fbq === 'function' && isBooking) window.fbq('trackCustom', 'BookClick', { placement: name });
     });
   });
 
