@@ -22,23 +22,6 @@
     });
   });
 
-  // Sticky mobile CTA: hidden on the first screen and next to the contacts block
-  var cta = document.querySelector('.mobile-cta');
-  var hero = document.querySelector('.hero__actions');
-  var contacts = document.getElementById('contacts');
-  if (cta && hero && 'IntersectionObserver' in window) {
-    var heroVisible = true, contactsVisible = false;
-    var update = function () { cta.classList.toggle('is-visible', !heroVisible && !contactsVisible); };
-    new IntersectionObserver(function (e) {
-      heroVisible = e[0].isIntersecting || e[0].boundingClientRect.top > 0; update();
-    }).observe(hero);
-    if (contacts) new IntersectionObserver(function (e) {
-      contactsVisible = e[0].isIntersecting; update();
-    }).observe(contacts);
-  } else if (cta) {
-    cta.classList.add('is-visible');
-  }
-
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();
